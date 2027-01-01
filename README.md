@@ -21,13 +21,7 @@
 
 ## Внешний вид
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/THEIGOREK/GAME-FPS-MONITOR-RELEASES/main/assets/monitor-full.png" alt="GAME FPS MONITOR — полный вид" width="520">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/THEIGOREK/GAME-FPS-MONITOR-RELEASES/main/assets/monitor-bar.png" alt="GAME FPS MONITOR — компактная строка" width="760">
-</p>
+Скриншоты интерфейса будут добавлены сюда после загрузки файлов изображений в репозиторий. Пока не показываем нерабочие изображения.
 
 ## Возможности
 
